@@ -1,0 +1,48 @@
+.hero-container {
+  position: relative;
+  min-height: 100vh;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  gap: 544px;
+  align-items: stretch;
+  color: #fafafa;
+  padding: 20px 154px;
+}
+
+.nav-placeholder {
+  display: flex;
+  width: 100%;
+  justify-content: space-between;
+  align-items: start;
+}
+
+.nav-placeholder h2,
+.nav-placeholder a {
+  font-weight: 300;
+  font-size: 1.625rem;
+}
+
+.nav-placeholder>a,
+.nav-right-placeholder a:first-of-type {
+  text-decoration: none;
+}
+
+.nav-middle-placeholder span {
+  display: block;
+  line-height: 1em;
+}
+
+.nav-right-placeholder {
+  display: flex;
+  flex-direction: column;
+}
+
+.nav-right-placeholder span {
+  display: block;
+  line-height: 1em;
+}
+
+.nav-right-placeholder a {
+  text-align: end;
+}

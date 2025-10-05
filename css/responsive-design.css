@@ -1,0 +1,102 @@
+@media (max-width: 1648px) {
+
+  .main-bottom-placeholder,
+  .footer-container,
+  .hero-container {
+    padding: 30px 20px 20px 20px;
+  }
+}
+
+@media (max-width: 1280px) {
+
+  .nav-placeholder h2,
+  .nav-placeholder a {
+    font-size: 1.375rem;
+  }
+
+  .main-top-placeholder h1,
+  .main-middle-left-placeholder h1,
+  .main-middle-right-placeholder h1 {
+    font-size: 4rem;
+  }
+
+  .main-bottom-container {
+    height: 550px;
+  }
+
+  .main-bottom-placeholder {
+    padding: 20px;
+  }
+
+  .footer-bottom-placeholder h1 {
+    font-size: 5rem;
+  }
+
+  .main-bottom-placeholder h1 {
+    font-size: 2rem;
+    white-space: normal;
+  }
+}
+
+@media (max-width: 800px) {
+  .hero-container {
+    gap: 332px;
+  }
+
+  .hero-placeholder,
+  .hero-placeholder-items,
+  .main-middle-container {
+    flex-direction: column;
+    align-items: start;
+  }
+
+  .hero-placeholder {
+    gap: 40px;
+  }
+
+  .main-middle-left-placeholder,
+  .main-middle-right-placeholder {
+    width: 100%;
+    height: 400px;
+  }
+
+  .main-middle-left-placeholder h1,
+  .main-middle-right-placeholder h1,
+  .main-top-placeholder h1 {
+    font-size: 3.125rem;
+  }
+
+  .main-middle-right-placeholder h1 {
+    white-space: normal;
+  }
+
+  .main-bottom-container {
+    height: 400px;
+  }
+
+  .main-bottom-placeholder h1 {
+    font-size: 1.5rem;
+  }
+
+  .footer {
+    height: 550px;
+  }
+
+  .footer-top-placeholder {
+    flex-direction: column;
+    gap: 16px;
+  }
+
+  .footer-top-left-items,
+  .footer-top-right-items {
+    flex: 0;
+  }
+
+  .footer-top-right-items p:last-child {
+    white-space: normal !important;
+  }
+
+  .footer-bottom-placeholder h1 {
+    font-size: 2rem;
+  }
+}

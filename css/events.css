@@ -1,0 +1,144 @@
+.nav-right-placeholder a {
+  text-decoration: none;
+}
+
+.hero-container {
+  position: relative;
+  min-height: 100vh;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  color: #fafafa;
+  gap: 96px;
+  padding: 20px 154px;
+}
+
+.hero-video {
+  position: absolute;
+  inset: 0;
+  width: 100vw;
+  height: 100%;
+  min-height: 100vh;
+  object-fit: cover;
+  filter: brightness(.5);
+  z-index: -1;
+  pointer-events: none;
+}
+
+.hero-placeholder {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 400px;
+}
+
+.hero-placeholder h1 {
+  width: 100%;
+  text-align: center;
+  font-size: 7.5rem;
+  font-weight: 300;
+}
+
+.main {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: black;
+  color: white;
+}
+
+.main-container {
+  display: flex;
+  flex-direction: column;
+  align-items: start;
+  justify-content: center;
+  gap: 40px;
+  padding: 100px 89px;
+  width: 100%;
+  max-width: fit-content;
+}
+
+.main-top-placeholder,
+.main-middle-placeholder {
+  display: flex;
+  gap: 40px;
+}
+
+.main-top-placeholder section {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  font-family: "Roboto-Mono", monospace;
+  font-size: 14px;
+}
+
+.main-middle-placeholder {
+  flex-direction: column;
+  font-family: "Roboto Flex", sans-serif;
+}
+
+.main-middle-placeholder section {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.main-middle-placeholder section h2 {
+  font-size: 2rem;
+  font-weight: 600;
+}
+
+.main-middle-placeholder section li {
+  font-size: 12px;
+  margin-left: 22px;
+}
+
+.main-container a {
+  font-family: "Roboto-Mono", monospace;
+  color: #404040;
+  border: none;
+  padding: 8px 20px;
+  border-radius: 22px;
+  background-color: #95FF8D;
+  font-size: 1rem;
+  transition: all .3s ease-in-out;
+  text-decoration: none;
+}
+
+.main-container a:hover {
+  color: black;
+}
+
+@media (max-width: 1280px) {
+  .hero-container {
+    gap: 20px !important;
+  }
+
+  .hero-placeholder h1 {
+    font-size: 4rem;
+  }
+
+  .main-container {
+    max-width: none;
+  }
+
+  .main-middle-placeholder section h2 {
+    font-size: 1.688rem;
+  }
+}
+
+@media (max-width: 800px) {
+  .main-container {
+    padding: 100px 20px;
+  }
+
+  .main-top-placeholder {
+    flex-direction: column;
+    gap: 30px;
+  }
+
+  .main-middle-placeholder section h2 {
+    font-size: 1.375rem;
+  }
+}

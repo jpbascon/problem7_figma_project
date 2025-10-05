@@ -1,0 +1,275 @@
+.hero-video {
+  position: absolute;
+  inset: 0;
+  width: 100vw;
+  height: 100%;
+  min-height: 100vh;
+  object-fit: cover;
+  filter: brightness(.5);
+  z-index: -1;
+  pointer-events: none;
+}
+
+.hero-placeholder {
+  display: flex;
+  font-family: "Roboto-Mono", monospace;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.hero-placeholder-items {
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  flex-shrink: 0;
+  gap: 40px;
+  padding: 16px;
+  border-radius: 8px;
+  background-color: rgba(28, 29, 31, .80);
+}
+
+.hero-placeholder-items-details {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  font-size: 14px;
+}
+
+.hero-placeholder a {
+  font-family: "Roboto-Mono", monospace;
+  background-color: #95FF8D;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 22px;
+  color: #3d653b;
+  font-size: 16px;
+  transition: color .3s ease-in-out;
+  text-decoration: none;
+}
+
+.hero-placeholder a:hover {
+  color: black;
+}
+
+.main {
+  display: flex;
+  flex-direction: column;
+  color: #fafafa;
+}
+
+.main-top-container {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  flex-shrink: 0;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  height: 700px;
+  z-index: 1;
+}
+
+.main-top-container::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: url("../assets/main1.jpg") no-repeat center center;
+  background-size: cover;
+  filter: brightness(.8);
+  z-index: -1;
+}
+
+.main-top-placeholder {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 14px;
+  padding: 32px 16px;
+  align-items: center;
+  width: 100%;
+  max-width: 1600px;
+  height: auto;
+}
+
+.main-top-placeholder::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-color: #1d1f1e;
+  opacity: .9;
+  z-index: -1;
+}
+
+.main-top-placeholder h1 {
+  font-size: 7.5rem;
+  text-align: center;
+  font-weight: 100;
+  line-height: .9;
+  white-space: pre-line;
+}
+
+.main-top-placeholder p {
+  font-family: "Roboto Flex", sans-serif;
+  white-space: pre-line;
+  line-height: 1.4;
+  text-align: center;
+  font-size: .7rem;
+  font-weight: 500;
+}
+
+.main-top-placeholder a {
+  font-family: "Roboto-Mono", monospace;
+  color: #95FF8D;
+  border: none;
+  padding: 8px 20px;
+  border-radius: 22px;
+  background-color: #404040;
+  font-size: 1rem;
+  transition: all .3s ease-in-out;
+  text-decoration: none;
+}
+
+.main-top-placeholder span {
+  text-decoration: underline;
+}
+
+.main-top-placeholder a:hover {
+  background-color: #1d1f1e;
+}
+
+.main-middle-container {
+  display: flex;
+  width: 100%;
+  height: 800px;
+}
+
+.main-middle-left-placeholder {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  width: 50%;
+  z-index: 1;
+}
+
+.main-middle-left-placeholder::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: url("../assets/main2.jpg") no-repeat center center;
+  background-size: cover;
+  z-index: -1;
+}
+
+.main-middle-left-placeholder h1,
+.main-middle-right-placeholder h1 {
+  text-align: center;
+  font-size: 7.5rem;
+  font-weight: 100;
+  line-height: 1.1;
+}
+
+.main-middle-left-placeholder p,
+.main-middle-right-placeholder p {
+  font-family: "Roboto Flex", sans-serif;
+  font-size: .7rem;
+  font-weight: 600;
+}
+
+.main-middle-right-placeholder h1 {
+  white-space: pre-line;
+  line-height: .9;
+}
+
+.main-middle-left-placeholder a {
+  margin-top: 2rem;
+  font-family: "Roboto-Mono", monospace;
+  background-color: #95FF8D;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 22px;
+  color: #3d653b;
+  font-size: 16px;
+  transition: color .3s ease-in-out;
+  text-decoration: none;
+}
+
+.main-middle-left-placeholder a:hover {
+  color: black;
+}
+
+.main-middle-right-placeholder {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 34px;
+  align-items: center;
+  background-color: #202020;
+  width: 50%;
+}
+
+.main-middle-right-placeholder a {
+  font-family: "Roboto-Mono", monospace;
+  color: #95FF8D;
+  border: none;
+  padding: 8px 20px;
+  border-radius: 22px;
+  background-color: #404040;
+  font-size: 1rem;
+  transition: all .3s ease-in-out;
+  text-decoration: none;
+}
+
+.main-middle-right-placeholder a span {
+  text-decoration: underline;
+}
+
+.main-middle-right-placeholder a:hover {
+  background-color: #2B2B2B;
+}
+
+.main-bottom-container {
+  background-color: #95FF8D;
+  font-family: "Roboto Flex", sans-serif;
+  color: #242025;
+  height: 700px;
+}
+
+.main-bottom-placeholder {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  height: 100%;
+  padding: 20px 154px;
+}
+
+.main-bottom-placeholder h1 {
+  font-size: 3rem;
+  font-weight: 600;
+  white-space: pre-line;
+  text-align: start;
+}
+
+.main-bottom-placeholder a {
+  font-family: "Roboto-Mono", monospace;
+  color: #95FF8D;
+  border: none;
+  padding: 8px 20px;
+  border-radius: 22px;
+  background-color: #404040;
+  font-size: 1rem;
+  transition: all .3s ease-in-out;
+  text-decoration: none;
+  width: fit-content;
+}
+
+.main-bottom-placeholder span {
+  text-decoration: underline;
+}
+
+.main-bottom-placeholder a:hover {
+  background-color: #1d1f1e;
+}
